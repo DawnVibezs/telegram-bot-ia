@@ -2,8 +2,9 @@
 
 Atendente virtual inteligente para Telegram, conectado à API da OpenAI (GPT-4o-mini).
 
-> **Transforme o atendimento da sua empresa em automático e inteligente em menos de 1 hora.**
-> Este projeto é um motor de IA pronto para ser personalizado para qualquer nicho (restaurantes, clínicas, lojas). Ele atua como um funcionário que conhece seu cardápio/serviços, regras e horários, atendendo e filtrando seus clientes 24h por dia, sem intervenção manual.
+> Transforme o atendimento da sua empresa em automático e inteligente em menos de 1 hora.
+
+> Motor de IA personalizável para qualquer nicho — restaurantes, clínicas, lojas. Atende, filtra e responde seus clientes 24h por dia, sem intervenção manual.
 
 ### ✨ Funcionalidades
 * **Memória de Contexto:** O bot lembra das últimas mensagens para manter uma conversa natural.
